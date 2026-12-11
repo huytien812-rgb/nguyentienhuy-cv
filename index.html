@@ -11,15 +11,18 @@
     --accent-soft:#e7f3ee; --bg:#f6f8fa; --card:#ffffff;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
+  html{-webkit-text-size-adjust:100%;}
   body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
-    background:var(--bg); color:var(--ink); line-height:1.65; font-size:16px;}
+    background:var(--bg); color:var(--ink); line-height:1.65; font-size:16px;
+    overflow-x:hidden;}
+  img{max-width:100%;}
   .wrap{max-width:860px; margin:0 auto; padding:40px 20px 64px;}
   header{background:var(--ink); color:#fff; border-radius:16px; padding:36px 36px 30px;}
   header h1{font-size:34px; letter-spacing:.5px; line-height:1.2;}
   header .role{color:#bcd8cc; font-size:17px; margin-top:8px;}
   .contact{display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:20px; font-size:14.5px; color:#dbe4ec;}
   .contact span{white-space:nowrap;}
-  .contact a{color:#fff; text-decoration:none; border-bottom:1px dotted #7fa08f;}
+  .contact a{color:#fff; text-decoration:none; border-bottom:1px dotted #7fa08f; overflow-wrap:anywhere;}
   section{background:var(--card); border:1px solid var(--line); border-radius:14px;
     padding:26px 30px; margin-top:18px;}
   h2{font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--accent);
@@ -38,14 +41,39 @@
     padding:5px 13px; font-size:14px; font-weight:600;}
   .cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;}
   .btn{display:inline-block; padding:11px 22px; border-radius:999px; font-weight:700;
-    font-size:15px; text-decoration:none;}
+    font-size:15px; text-decoration:none; min-height:44px; line-height:1.4;}
   .btn-primary{background:var(--accent); color:#fff;}
   .btn-ghost{background:#fff; color:var(--accent); border:1.5px solid var(--accent);}
   footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:26px;}
+  /* Máy tính bảng */
+  @media (max-width:720px){
+    .wrap{padding:32px 16px 48px;}
+    header{padding:30px 28px 26px;}
+    header h1{font-size:30px;}
+    header .role{font-size:16px;}
+    section{padding:24px 24px;}
+  }
+  /* Điện thoại */
   @media (max-width:560px){
-    header{padding:26px 22px;}
-    header h1{font-size:27px;}
-    section{padding:20px 20px;}
+    body{font-size:15.5px;}
+    .wrap{padding:20px 12px 40px;}
+    header{padding:26px 20px 22px; border-radius:14px;}
+    header h1{font-size:26px;}
+    header .role{font-size:15px;}
+    .contact{gap:6px 16px; font-size:14px;}
+    .contact span{white-space:normal;}
+    section{padding:20px 18px; margin-top:14px; border-radius:12px;}
+    .job h3{font-size:16.5px;}
+    .tag{font-size:13.5px; padding:5px 12px;}
+    .cta{flex-direction:column;}
+    .btn{width:100%; text-align:center; padding:13px 22px;}
+  }
+  /* Điện thoại màn hình nhỏ */
+  @media (max-width:380px){
+    header{padding:22px 18px;}
+    header h1{font-size:23px;}
+    section{padding:18px 16px;}
+    .wrap{padding:16px 10px 36px;}
   }
   @media print{
     body{background:#fff;}
