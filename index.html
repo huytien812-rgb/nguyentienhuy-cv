@@ -17,7 +17,11 @@
     overflow-x:hidden;}
   img{max-width:100%;}
   .wrap{max-width:860px; margin:0 auto; padding:40px 20px 64px;}
-  header{background:var(--ink); color:#fff; border-radius:16px; padding:36px 36px 30px;}
+  header{background:var(--ink); color:#fff; border-radius:16px; padding:36px 36px 30px;
+    display:flex; gap:28px; align-items:center;}
+  .avatar{width:132px; height:176px; object-fit:cover; object-position:top center;
+    border-radius:12px; border:3px solid rgba(255,255,255,.28); flex-shrink:0;}
+  .header-text{flex:1; min-width:0;}
   header h1{font-size:34px; letter-spacing:.5px; line-height:1.2;}
   header .role{color:#bcd8cc; font-size:17px; margin-top:8px;}
   .contact{display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:20px; font-size:14.5px; color:#dbe4ec;}
@@ -57,10 +61,12 @@
   @media (max-width:560px){
     body{font-size:15.5px;}
     .wrap{padding:20px 12px 40px;}
-    header{padding:26px 20px 22px; border-radius:14px;}
+    header{padding:26px 20px 22px; border-radius:14px;
+      flex-direction:column; align-items:center; text-align:center; gap:16px;}
+    .avatar{width:120px; height:160px;}
     header h1{font-size:26px;}
     header .role{font-size:15px;}
-    .contact{gap:6px 16px; font-size:14px;}
+    .contact{gap:6px 16px; font-size:14px; justify-content:center;}
     .contact span{white-space:normal;}
     section{padding:20px 18px; margin-top:14px; border-radius:12px;}
     .job h3{font-size:16.5px;}
@@ -88,13 +94,16 @@
 <div class="wrap">
 
   <header>
-    <h1>Nguyễn Tiến Huy</h1>
-    <div class="role">Kỹ thuật viên / Kỹ sư điện — Tự động hóa &nbsp;·&nbsp; Kỹ thuật viên máy tính</div>
-    <div class="contact">
-      <span>📅 Sinh ngày 08/01/2000</span>
-      <span>📍 Kinh Môn, TP Hải Phòng</span>
-      <span>✉️ <a href="mailto:huytien812a@gmail.com">huytien812a@gmail.com</a></span>
-      <span>📞 <a href="tel:+84342052386">0342 052 386</a></span>
+    <img class="avatar" src="avatar.jpg" alt="Ảnh chân dung Nguyễn Tiến Huy">
+    <div class="header-text">
+      <h1>Nguyễn Tiến Huy</h1>
+      <div class="role">Kỹ thuật viên / Kỹ sư điện — Tự động hóa &nbsp;·&nbsp; Kỹ thuật viên máy tính</div>
+      <div class="contact">
+        <span>📅 Sinh ngày 08/01/2000</span>
+        <span>📍 Kinh Môn, TP Hải Phòng</span>
+        <span>✉️ <a href="mailto:huytien812a@gmail.com">huytien812a@gmail.com</a></span>
+        <span>📞 <a href="tel:+84342052386">0342 052 386</a></span>
+      </div>
     </div>
   </header>
 
