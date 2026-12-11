@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nguyễn Tiến Huy — Kỹ thuật viên điện, tự động hóa</title>
-<meta name="description" content="CV của Nguyễn Tiến Huy — Kỹ thuật viên / Kỹ sư điện, tự động hóa. Kinh Môn, Hải Phòng.">
+<title>Nguyễn Tiến Huy — CV</title>
+<meta name="description" content="CV of Nguyễn Tiến Huy — Store Manager & Estimator, Industrial Automatic Electricity. Hai Phong, Vietnam.">
 <style>
   :root{
     --ink:#1c2530; --muted:#5b6b7a; --line:#e3e8ee; --accent:#0b6e4f;
@@ -17,32 +17,35 @@
     overflow-x:hidden;}
   img{max-width:100%;}
   .wrap{max-width:860px; margin:0 auto; padding:40px 20px 64px;}
-  header{background:var(--ink); color:#fff; border-radius:16px; padding:36px 36px 30px;
-    display:flex; gap:28px; align-items:center;}
-  .avatar{width:132px; height:176px; object-fit:cover; object-position:top center;
-    border-radius:12px; border:3px solid rgba(255,255,255,.28); flex-shrink:0;}
+  header{background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:32px 36px; display:flex; gap:32px; align-items:flex-start;}
+  .avatar{width:150px; height:200px; object-fit:cover; object-position:top center;
+    border-radius:10px; flex-shrink:0;}
   .header-text{flex:1; min-width:0;}
-  header h1{font-size:34px; letter-spacing:.5px; line-height:1.2;}
-  header .role{color:#bcd8cc; font-size:17px; margin-top:8px;}
-  .contact{display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:20px; font-size:14.5px; color:#dbe4ec;}
-  .contact span{white-space:nowrap;}
-  .contact a{color:#fff; text-decoration:none; border-bottom:1px dotted #7fa08f; overflow-wrap:anywhere;}
+  header h1{font-size:34px; letter-spacing:.5px; line-height:1.2; color:var(--ink);}
+  .info{margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:6px 24px;
+    font-size:15px; color:var(--ink);}
+  .info span{overflow-wrap:anywhere;}
+  .info a{color:var(--ink); text-decoration:none; border-bottom:1px dotted #9aa8b5;}
   section{background:var(--card); border:1px solid var(--line); border-radius:14px;
     padding:26px 30px; margin-top:18px;}
-  h2{font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--accent);
-    margin-bottom:12px;}
+  h2{font-size:14px; letter-spacing:2px; text-transform:uppercase; color:var(--accent);
+    margin-bottom:14px; padding-bottom:8px; border-bottom:2px solid var(--accent-soft);}
   p{margin-bottom:10px;}
   p:last-child{margin-bottom:0;}
-  .job{margin-bottom:18px;}
+  .job{margin-bottom:20px;}
   .job:last-child{margin-bottom:0;}
+  .job-head{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;}
   .job h3{font-size:17.5px;}
-  .job .time{color:var(--muted); font-size:14px; margin-bottom:6px;}
+  .job .time{color:var(--muted); font-size:14px; white-space:nowrap;}
+  .job .role{color:var(--muted); font-size:15px; margin:2px 0 6px;}
   ul{padding-left:20px;}
   li{margin-bottom:6px;}
   li:last-child{margin-bottom:0;}
-  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:4px;}
-  .tag{background:var(--accent-soft); color:var(--accent); border-radius:999px;
-    padding:5px 13px; font-size:14px; font-weight:600;}
+  .edu-line{font-size:16.5px;}
+  .edu-line .time{color:var(--muted); font-size:14px;}
+  .achieve{display:grid; grid-template-columns:110px 1fr; gap:4px 16px; font-size:15.5px;}
+  .achieve .year{color:var(--muted);}
   .cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;}
   .btn{display:inline-block; padding:11px 22px; border-radius:999px; font-weight:700;
     font-size:15px; text-decoration:none; min-height:44px; line-height:1.4;}
@@ -52,9 +55,8 @@
   /* Máy tính bảng */
   @media (max-width:720px){
     .wrap{padding:32px 16px 48px;}
-    header{padding:30px 28px 26px;}
+    header{padding:28px 24px; gap:24px;}
     header h1{font-size:30px;}
-    header .role{font-size:16px;}
     section{padding:24px 24px;}
   }
   /* Điện thoại */
@@ -62,15 +64,16 @@
     body{font-size:15.5px;}
     .wrap{padding:20px 12px 40px;}
     header{padding:26px 20px 22px; border-radius:14px;
-      flex-direction:column; align-items:center; text-align:center; gap:16px;}
-    .avatar{width:120px; height:160px;}
+      flex-direction:column; align-items:center; text-align:center;}
+    .avatar{width:132px; height:176px;}
     header h1{font-size:26px;}
-    header .role{font-size:15px;}
-    .contact{gap:6px 16px; font-size:14px; justify-content:center;}
-    .contact span{white-space:normal;}
+    .info{grid-template-columns:1fr; gap:4px; text-align:left; margin-top:14px;}
     section{padding:20px 18px; margin-top:14px; border-radius:12px;}
+    .job-head{flex-direction:column; gap:0;}
+    .job .time{white-space:normal;}
     .job h3{font-size:16.5px;}
-    .tag{font-size:13.5px; padding:5px 12px;}
+    .achieve{grid-template-columns:1fr; gap:0 0;}
+    .achieve .year{font-weight:600; color:var(--ink);}
     .cta{flex-direction:column;}
     .btn{width:100%; text-align:center; padding:13px 22px;}
   }
@@ -84,8 +87,8 @@
   @media print{
     body{background:#fff;}
     .wrap{max-width:100%; padding:0;}
-    header{border-radius:0;}
-    section{border:none; border-bottom:1px solid var(--line); border-radius:0;}
+    header, section{border:none; border-radius:0;}
+    section{border-bottom:1px solid var(--line);}
     .cta{display:none;}
   }
 </style>
@@ -94,69 +97,90 @@
 <div class="wrap">
 
   <header>
-    <img class="avatar" src="avatar.jpg" alt="Ảnh chân dung Nguyễn Tiến Huy">
+    <img class="avatar" src="avatar.jpg" alt="Photo of Nguyễn Tiến Huy">
     <div class="header-text">
       <h1>Nguyễn Tiến Huy</h1>
-      <div class="role">Kỹ thuật viên / Kỹ sư điện — Tự động hóa &nbsp;·&nbsp; Kỹ thuật viên máy tính</div>
-      <div class="contact">
-        <span>📅 Sinh ngày 08/01/2000</span>
-        <span>📍 Kinh Môn, TP Hải Phòng</span>
-        <span>✉️ <a href="mailto:huytien812a@gmail.com">huytien812a@gmail.com</a></span>
-        <span>📞 <a href="tel:+84342052386">0342 052 386</a></span>
+      <div class="info">
+        <span>Dob: 08 / 01 / 2000</span>
+        <span>Gender: Male</span>
+        <span>Phone: <a href="tel:+84327012012">0327 012 012</a></span>
+        <span>Email: <a href="mailto:Huytien812@gmail.com">Huytien812@gmail.com</a></span>
+        <span>Address: Kim Xuyen, Pham Su manh, Hai Phong</span>
       </div>
     </div>
   </header>
 
   <section>
-    <h2>Mục tiêu nghề nghiệp</h2>
-    <p>Tìm việc làm ổn định gần nhà (Kinh Môn – Đông Triều – Chí Linh), phát huy bằng điện tự động hóa và kinh nghiệm kỹ thuật thực tế, có cơ hội học thêm và gắn bó lâu dài.</p>
+    <h2>Education</h2>
+    <p class="edu-line"><strong>07/2018 – 08/2022 &nbsp; Hai Phong University</strong><br>
+    Major: Industrial Automatic Electricity &nbsp;·&nbsp; GPA: 2.93/4</p>
   </section>
 
   <section>
-    <h2>Học vấn</h2>
-    <p><strong>Bằng Đại học</strong> — chuyên ngành Điện tự động hóa.</p>
+    <h2>Objective</h2>
+    <p>Worked at an M&amp;E company for over 4 years, responsible for material quantity takeoff, cost estimation and material management. Seeking a new opportunity to learn new skills, take on new challenges and develop my career.</p>
   </section>
 
   <section>
-    <h2>Kinh nghiệm làm việc</h2>
+    <h2>Work Experience</h2>
     <div class="job">
-      <h3>Kinh doanh màn hình máy tính trên Shopee</h3>
-      <div class="time">2025 — nay</div>
+      <div class="job-head">
+        <h3>339 Construction and Trading Service Co., Ltd</h3>
+        <span class="time">06/2022 – 09/2026</span>
+      </div>
+      <div class="role">Store Manager &amp; Estimator</div>
       <ul>
-        <li>Vận hành gian hàng Shopee (TopE New, tope_2nd): đăng sản phẩm, tối ưu tiêu đề và mô tả, xử lý đơn hàng, khiếu nại và chính sách sàn.</li>
-        <li>Kiểm tra, test màn hình cũ (hàng bãi), tư vấn kỹ thuật cho khách, phân loại hàng bán và hàng bán xác.</li>
-        <li>Doanh thu tích lũy khoảng 276 triệu đồng; đã đăng ký mã số thuế kinh doanh cá nhân.</li>
+        <li><strong>Team Management:</strong> Lead the team and develop work plans.</li>
+        <li><strong>Material Management:</strong> Source materials, compare prices, and manage inventory.</li>
+        <li><strong>Reporting:</strong> Monitor work progress, identify issues, and provide daily reports to management.</li>
+        <li><strong>Technical Drawing:</strong> Read 2D technical drawings for material quantity takeoff and cost estimation.</li>
       </ul>
     </div>
     <div class="job">
-      <h3>Sản xuất nội dung và vận hành Page Facebook</h3>
-      <div class="time">2025 — nay</div>
+      <div class="job-head">
+        <h3>Honor Science and Technology Co., Ltd</h3>
+        <span class="time">12/2021 – 03/2022</span>
+      </div>
+      <div class="role">Internship</div>
       <ul>
-        <li>Quay, dựng video ngắn, lồng tiếng và đăng Reels; vận hành gian hàng TikTok Shop.</li>
-        <li>Sử dụng công cụ AI hỗ trợ sản xuất nội dung và xử lý hình ảnh, video.</li>
+        <li>Assisted in daily operational tasks and learned basic workplace safety standards.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head">
+        <h3>Tung Lam Construction and Trading Service Co., Ltd</h3>
+        <span class="time">11/2018 – 06/2020</span>
+      </div>
+      <div class="role">Electrical Support Staff</div>
+      <ul>
+        <li>Supported main engineer in electrical system maintenance and troubleshooting.</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2>Kỹ năng</h2>
-    <div class="tags">
-      <span class="tag">Test &amp; sửa phần cứng máy tính, màn hình</span>
-      <span class="tag">Tư vấn kỹ thuật</span>
-      <span class="tag">Shopee / TikTok Shop</span>
-      <span class="tag">Quay, dựng video (CapCut)</span>
-      <span class="tag">Tin học văn phòng</span>
-      <span class="tag">Công cụ AI</span>
-    </div>
-    <p style="margin-top:14px;">Làm việc độc lập, chịu khó, sẵn sàng học thêm kỹ năng mới (PLC, bảo trì nhà máy).</p>
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Language:</strong> Basic English communication.</li>
+      <li><strong>Computer:</strong> Word, Excel, PowerPoint.</li>
+      <li>AutoCAD (2D drawing reading).</li>
+      <li>Quick to learn and adapt to new software.</li>
+    </ul>
   </section>
 
   <section>
-    <h2>Mong muốn</h2>
-    <p>Ưu tiên việc làm gần nhà, giờ hành chính, có đào tạo thêm về chuyên môn.</p>
+    <h2>Certifications &amp; Achievements</h2>
+    <ul>
+      <li><strong>TOEIC Certificate</strong> — Score: 535, IIG Vietnam.</li>
+      <li><strong>Graduation Thesis:</strong> Cellpin sorting line using Siemens PLC with HMI for monitoring.</li>
+    </ul>
+    <div class="achieve" style="margin-top:10px;">
+      <span class="year">2019</span><span>Third Prize, Faculty-level Scientific Research.</span>
+      <span class="year">2018 – 2021</span><span>Hai Phong University Scholarship.</span>
+    </div>
     <div class="cta">
-      <a class="btn btn-primary" href="mailto:huytien812a@gmail.com">Liên hệ qua email</a>
-      <a class="btn btn-ghost" href="tel:+84342052386">Gọi 0342 052 386</a>
+      <a class="btn btn-primary" href="mailto:Huytien812@gmail.com">Contact by email</a>
+      <a class="btn btn-ghost" href="tel:+84327012012">Call 0327 012 012</a>
     </div>
   </section>
 
